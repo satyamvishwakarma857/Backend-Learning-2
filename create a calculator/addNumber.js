@@ -1,0 +1,6 @@
+const addNumber = (req,res)=>{
+  res.writeHead(200,{'Content-Type':'text/html'});
+  res.write('<h1>Addition Result</h1>');
+  
+}
+export default addNumber;
