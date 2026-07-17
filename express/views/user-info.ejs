@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Information</title>
+</head>
+<body>
+  <h1>User Information</h1>
+  <p>This is the user information page.</p>
+
+  <ul>
+   <% userInfo.forEach((user) => { %>
+      <li><strong>Name:</strong> <%= user.name %></li>
+      <li><strong>Price per Night:</strong> <%= user.price %></li>
+      <li><strong>Location:</strong> <%= user.location %></li>
+      <li><strong>Rating:</strong> <%= user.rating %></li>
+    <%})%>
+   
+  </ul>
+  <a href="/">Back to Home</a>
+ 
+</body>
+</html>

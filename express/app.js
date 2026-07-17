@@ -1,46 +1,27 @@
 import express from "express";
-import contactus from "./contact-us.js";
-import inputPage from "./input-page.js";
+
+import homeRouter from "./routes/homeRouter.js";
+import hostRouter from "./routes/hostRouter.js";
+import userInfoRouter from "./routes/userInfo.js";
 const app = express();  
 
+app.set("view engine", "ejs");  
+app.set("views", "views");  
 
-app.use((req, res, next) => {
-    console.log("i am 1st",req.url);
-    // res.send("Hello from Express");
-    next();
+app.use(express.urlencoded({ extended: true }));
 
-    
-  }
-)
-app.use((req, res, next) => {
-    console.log("i am 2nd",req.method);
-    next();
-    
-  }
-)
-app.use((req, res, next) => {
-    console.log("i am 3rd");
-    // res.send("Hello from Express.......");
-    next();
-    
-  }
-)
+app.use( homeRouter);
 
-app.get("/", (req, res, next) => {
-    contactus(req,res);
-    next();
-})
+app.use("/host", hostRouter);
 
-app.get("/contact-us", (req, res, next) => {
-   inputPage(req,res);
-   
 
-})
-app.post("/contact-us", (req, res, next) => {
-   
-   res.send("Thank you for contacting us");
+app.use(userInfoRouter);
 
-})
+
+
+
+
+
 
 
 

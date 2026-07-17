@@ -1,0 +1,26 @@
+[
+  {
+    "name": "amar",
+    "price": "344",
+    "location": "antu",
+    "rating": "2"
+  },
+  {
+    "name": "nanchu",
+    "price": "299",
+    "location": "chandika",
+    "rating": "3"
+  },
+  {
+    "name": "nanchu",
+    "price": "299",
+    "location": "chandika",
+    "rating": "3"
+  },
+  {
+    "name": "aman",
+    "price": "399",
+    "location": "kishuganj",
+    "rating": "2"
+  }
+]
